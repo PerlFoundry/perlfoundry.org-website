@@ -1,0 +1,26 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'PerlFoundry'
+[params]
+  tagline = 'Better AI for Perl. Built in the open.'
+  description = 'An open, community-driven effort to deliver high-quality, Perl-aware AI tools, data, and evaluation for the Perl ecosystem.'
+[[menus.main]]
+  name = 'About'
+  url = '/about/'
+  weight = 10
+[[menus.main]]
+  name = 'Projects'
+  url = '/projects/'
+  weight = 20
+#[[menus.main]]
+#  name = 'Datasets'
+#  url = '#'
+#  weight = 30
+[[menus.main]]
+  name = 'Get Involved'
+  url = '/get-involved/'
+  weight = 40
+#[[menus.main]]
+#  name = 'News'
+#  url = '#'
+#  weight = 50

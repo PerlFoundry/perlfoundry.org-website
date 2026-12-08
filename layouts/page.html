@@ -1,0 +1,19 @@
+{{ define "main" }}
+
+<section class="page-hero">
+    <div class="page-hero-inner">
+        <h1>{{ .Title }}</h1>
+
+        {{ with .Description }}
+            <p>{{ . }}</p>
+        {{ end }}
+    </div>
+</section>
+
+<article class="content-page">
+    <div class="page-body">
+        {{ .Content }}
+    </div>
+</article>
+
+{{ end }}
