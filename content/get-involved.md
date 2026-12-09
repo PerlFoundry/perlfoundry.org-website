@@ -17,6 +17,8 @@ We welcome conversations about Perl best practices, software quality, responsibl
 
 You don't need to be an AI expert to participate. Your experience with Perl matters.
 
+[Join us on Matrix](https://matrix.to/#/#perlfoundry:perl.org)
+
 ## Collaborate on GitHub
 
 The PerlFoundry GitHub organization is home to our development efforts. As our projects take shape, you'll find source code, documentation, discussions, issue trackers, and opportunities to contribute.
